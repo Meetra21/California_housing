@@ -18,7 +18,7 @@ The dataset includes housing-related attributes such as median income, house age
 
 - **Name**: California Housing Dataset  
 - **Source**: [Scikit-learn built-in dataset](https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset)  
-- **Samples**: 20,640 entries (1990 U.S. Census data)  
+- **Samples**: 20,640 entries ( U.S. Census data)  
 - **Features** (8 numeric features):  
 
 | Feature              | Description |
